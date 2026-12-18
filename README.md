@@ -54,11 +54,10 @@ Tout le contenu de la fiche défile dans **une seule `LazyColumn`**, de l’imag
 
 ## Captures d’écran
 
-> À placer dans `docs/screenshots/` (capture depuis l’émulateur : bouton appareil photo de la barre latérale).
-
-| Liste des séries | Recherche | Fiche détaillée | Tablette / paysage |
-|---|---|---|---|
-| ![Liste](docs/screenshots/liste.png) | ![Recherche](docs/screenshots/recherche.png) | ![Fiche](docs/screenshots/fiche.png) | ![Tablette](docs/screenshots/tablette.png) |
+| Liste des séries | Recherche | Fiche détaillée |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/liste.png" width="260" alt="Liste des séries populaires"> | <img src="docs/screenshots/recherche.png" width="260" alt="Résultats de recherche"> | <img src="docs/screenshots/fiche.png" width="260" alt="Fiche détaillée de The Flash"> |
+| Séries populaires, grille paginée | Recherche « luc » : résultats et fin de liste | Image, infos, genres, synopsis |
 
 ---
 
