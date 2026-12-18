@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SeriesTrack</string>
+    <string name="app_tagline">Les séries TV du moment</string>
+
+    <!-- Actions communes -->
+    <string name="action_retry">Réessayer</string>
+    <string name="action_back">Retour</string>
+    <string name="action_close">Fermer</string>
+    <string name="loading">Chargement…</string>
+
+    <!-- Recherche -->
+    <string name="search_placeholder">Rechercher une série…</string>
+    <string name="search_clear">Effacer la recherche</string>
+
+    <!-- Écran liste -->
+    <string name="section_popular">Séries populaires</string>
+    <string name="section_results">Résultats pour « %1$s »</string>
+    <plurals name="shows_count">
+        <item quantity="one">%1$s série</item>
+        <item quantity="many">%1$s séries</item>
+        <item quantity="other">%1$s séries</item>
+    </plurals>
+    <plurals name="results_count">
+        <item quantity="one">%1$s résultat</item>
+        <item quantity="many">%1$s résultats</item>
+        <item quantity="other">%1$s résultats</item>
+    </plurals>
+    <string name="list_load_more_error">Impossible de charger la suite.</string>
+    <string name="list_end">Vous avez atteint la fin de la liste</string>
+    <string name="empty_title">Aucun résultat</string>
+    <string name="empty_message">Aucune série ne correspond à « %1$s ». Vérifiez l’orthographe ou essayez un autre titre.</string>
+    <string name="empty_popular_message">Aucune série populaire n’est disponible pour le moment.</string>
+    <string name="refresh_failed">Actualisation impossible. Vérifiez votre connexion.</string>
+    <string name="unknown_network">Chaîne inconnue</string>
+    <string name="unknown_value">—</string>
+    <string name="cd_poster">Affiche de %1$s</string>
+
+    <!-- Statuts des séries -->
+    <string name="status_running">En cours</string>
+    <string name="status_ended">Terminée</string>
+    <string name="status_canceled">Annulée</string>
+    <string name="status_tbd">À déterminer</string>
+    <string name="status_in_development">En développement</string>
+    <string name="status_new">Nouvelle série</string>
+
+    <!-- Erreurs -->
+    <string name="error_title">Oups, un problème est survenu</string>
+    <string name="error_no_connection">Pas de connexion Internet. Vérifiez votre réseau puis réessayez.</string>
+    <string name="error_timeout">Le serveur met trop de temps à répondre. Réessayez dans un instant.</string>
+    <string name="error_network">Erreur réseau. Réessayez dans un instant.</string>
+    <string name="error_server">Le service EpisoDate est momentanément indisponible.</string>
+    <string name="error_data">Les données reçues sont illisibles.</string>
+    <string name="error_not_found">Cette série est introuvable.</string>
+    <string name="error_unknown">Une erreur inattendue est survenue.</string>
+
+    <!-- Écran fiche détaillée -->
+    <string name="detail_start">Début</string>
+    <string name="detail_end">Fin</string>
+    <string name="detail_runtime">Durée</string>
+    <string name="detail_rating">Note</string>
+    <string name="detail_runtime_value">%1$d min</string>
+    <string name="detail_rating_value">%1$s/10</string>
+    <plurals name="detail_rating_votes">
+        <item quantity="one">%1$s vote</item>
+        <item quantity="many">%1$s votes</item>
+        <item quantity="other">%1$s votes</item>
+    </plurals>
+    <string name="detail_still_running">En cours</string>
+    <string name="detail_trailer">Voir la bande-annonce</string>
+    <string name="detail_genres">Genres</string>
+    <string name="detail_synopsis">Synopsis</string>
+    <string name="detail_no_description">Aucune description disponible.</string>
+    <string name="detail_read_more">Lire la suite</string>
+    <string name="detail_read_less">Réduire</string>
+    <string name="detail_next_episode">Prochain épisode</string>
+    <string name="detail_episode_code">S%1$02d · E%2$02d</string>
+    <string name="detail_airs_on">Diffusion le %1$s</string>
+    <string name="detail_airs_today">Aujourd’hui</string>
+    <string name="detail_airs_tomorrow">Demain</string>
+    <plurals name="detail_airs_in_days">
+        <item quantity="one">Dans %1$d jour</item>
+        <item quantity="many">Dans %1$d jours</item>
+        <item quantity="other">Dans %1$d jours</item>
+    </plurals>
+    <string name="detail_gallery">Galerie</string>
+    <plurals name="pictures_count">
+        <item quantity="one">%1$d image</item>
+        <item quantity="many">%1$d images</item>
+        <item quantity="other">%1$d images</item>
+    </plurals>
+    <string name="cd_picture">Image %1$d de %2$s</string>
+    <string name="detail_picture_position">%1$d / %2$d</string>
+    <string name="detail_episodes">Épisodes</string>
+    <plurals name="episodes_count">
+        <item quantity="one">%1$d épisode</item>
+        <item quantity="many">%1$d épisodes</item>
+        <item quantity="other">%1$d épisodes</item>
+    </plurals>
+    <string name="detail_season">Saison %1$d</string>
+    <string name="detail_specials">Épisodes spéciaux</string>
+    <string name="detail_episode_number">E%1$02d</string>
+    <string name="detail_episode_untitled">Épisode %1$d</string>
+    <string name="detail_no_episodes">Aucun épisode répertorié.</string>
+
+    <!-- Mode tablette / paysage -->
+    <string name="pane_placeholder_title">Sélectionnez une série</string>
+    <string name="pane_placeholder_message">Sa fiche détaillée s’affichera ici.</string>
+</resources>
