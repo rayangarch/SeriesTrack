@@ -4,7 +4,7 @@ Application Android en **Kotlin / Jetpack Compose / Material 3** qui affiche les
 
 | | |
 |---|---|
-| **Binôme** | Rayan GARCH · *Prénom NOM du binôme* |
+| **Binôme** | Rayan GARCH · Ilyasse Dounia |
 | **Formation** | ESILV |
 | **Vidéo de démonstration** | *lien à ajouter* |
 | **APK** | onglet **Releases** du dépôt (`SeriesTrack-debug.apk`) |
@@ -269,7 +269,7 @@ git push origin v1.0.0
 | Membre | Contributions |
 |---|---|
 | Rayan GARCH | Étape 0 (inspection JSON), couche `data` (modèles, Retrofit, Repository), écran liste : grille, pagination, recherche et debounce, tests du ViewModel |
-| *Binôme* | Navigation typée, écran fiche détaillée (stickyHeader, galerie, prochain épisode), thème Material 3, mise en page tablette, animations, README et vidéo |
+| Ilyasse Dounia | Navigation typée, écran fiche détaillée (stickyHeader, galerie, prochain épisode), thème Material 3, mise en page tablette, animations, README et vidéo |
 
 ---
 
