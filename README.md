@@ -6,7 +6,7 @@ Application Android en **Kotlin / Jetpack Compose / Material 3** qui affiche les
 |---|---|
 | **Binôme** | Rayan GARCH · Ilyasse Dounia |
 | **Formation** | ESILV |
-| **Vidéo de démonstration** | *(https://youtu.be/khkP7cT4uDI)* |
+| **Vidéo de démonstration** | *([https://youtu.be/khkP7cT4uDI](https://youtube.com/shorts/c5xhZVHew8I?feature=share))* |
 | **APK** | onglet **Releases** du dépôt (`SeriesTrack-debug.apk`) |
 
 ---
